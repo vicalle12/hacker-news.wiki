@@ -1,1 +1,4 @@
-Welcome to the hacker-news wiki!
+
+# Dificultadas
+
+## Heroku
